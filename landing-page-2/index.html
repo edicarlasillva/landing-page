@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me Poupe! - Saia do Vermelho e Construa sua Liberdade Financeira</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <!-- Background Pattern -->
+        <div class="hero-bg">
+            <div class="hero-bg-gradient"></div>
+            <div class="hero-bg-circle hero-bg-circle-1"></div>
+            <div class="hero-bg-circle hero-bg-circle-2"></div>
+            <div class="hero-bg-circle hero-bg-circle-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Left Column - Content -->
+                <div class="hero-content">
+                    <!-- Badge -->
+                    <div class="hero-badge">
+                        ✨ Método comprovado por +10.000 pessoas
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 class="hero-title">
+                        Saia do 
+                        <span class="hero-highlight">
+                            Vermelho
+                            <svg class="hero-underline" viewBox="0 0 100 10" fill="none">
+                                <path d="M0 8C20 4 40 2 60 4C80 6 90 8 100 6" stroke="#FF5A5F" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </span>
+                        e Construa sua 
+                        <span class="hero-highlight">Liberdade Financeira</span>
+                        em 90 Dias!
+                    </h1>
+
+                    <!-- Subtitle -->
+                    <p class="hero-subtitle">
+                        O método <strong>passo a passo</strong> que já transformou a vida financeira de milhares de pessoas. 
+                        <span class="hero-subtitle-highlight">Sem enrolação, sem teoria chata</span> - só resultados reais!
+                    </p>
+
+                    <!-- Benefits List -->
+                    <div class="hero-benefits">
+                        <div class="hero-benefit">✅ Quite suas dívidas de vez</div>
+                        <div class="hero-benefit">✅ Crie sua reserva de emergência</div>
+                        <div class="hero-benefit">✅ Aprenda a investir do zero</div>
+                        <div class="hero-benefit">✅ Multiplique sua renda</div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero-cta">
+                        <button class="btn-primary" onclick="scrollToOffer()">
+                            QUERO TRANSFORMAR MINHA VIDA AGORA!
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        
+                        <button class="btn-video" onclick="openVideoModal()">
+                            <div class="btn-video-icon">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            Ver como funciona (2 min)
+                        </button>
+                    </div>
+
+                    <!-- Social Proof -->
+                    <div class="hero-social-proof">
+                        <div class="hero-avatars">
+                            <div class="hero-avatar">A</div>
+                            <div class="hero-avatar">B</div>
+                            <div class="hero-avatar">C</div>
+                            <div class="hero-avatar">D</div>
+                            <div class="hero-avatar">E</div>
+                        </div>
+                        <span>+10.000 pessoas já transformaram suas vidas</span>
+                    </div>
+                </div>
+
+                <!-- Right Column - Image/Video -->
+                <div class="hero-image">
+                    <div class="hero-image-container">
+                        <div class="hero-image-content">
+                            <div class="hero-creator">
+                                <div class="hero-creator-avatar">
+                                    👩‍💼
+                                </div>
+                                <h3>Nathalia Arcuri</h3>
+                                <p>Especialista em Finanças Pessoais</p>
+                            </div>
+                            <div class="hero-play-overlay" onclick="openVideoModal()">
+                                <div class="hero-play-button">
+                                    <svg class="hero-play-icon" viewBox="0 0 24 24">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating testimonial -->
+                    <div class="hero-testimonial">
+                        <div class="hero-testimonial-stars">
+                            <span class="hero-testimonial-name">Maria S.</span>
+                        </div>
+                        <div class="hero-testimonial-rating">
+                            ★★★★★
+                        </div>
+                        <p class="hero-testimonial-text">
+                            "Em 30 dias saí do vermelho e já tenho R$ 2.000 na poupança!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Section -->
+    <section id="personal" class="personal">
+      <div class="container">
+        <div class="personal-content">
+          <div class="personal-text">
+            <h2>Quem é <span class="highlight">Nathalia Arcuri</span>?</h2>
+            <p>
+              Sou especialista em educação financeira há mais de 10 anos, já ajudei milhares de pessoas a organizarem suas finanças e conquistarem a independência financeira.
+            </p>
+            <p>
+              Minha missão é democratizar o conhecimento financeiro e mostrar que qualquer pessoa pode ter uma vida financeira saudável e próspera.
+            </p>
+            <div class="personal-stats">
+              <div class="stat-item">
+                <span class="stat-number">500K+</span>
+                <span class="stat-label">Seguidores</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">50K+</span>
+                <span class="stat-label">Alunos</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Anos</span>
+              </div>
+            </div>
+          </div>
+          <div class="personal-image">
+            <div class="personal-image-container">
+              <div class="personal-image-content">
+                <div class="personal-avatar">
+                  👩‍💼
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="product" class="product">
+      <div class="container">
+        <div class="product-content">
+          <h2>O que você vai aprender no <span class="highlight">Método Me Poupe</span>?</h2>
+          <p>
+            Um sistema completo e prático para você sair das dívidas, organizar suas finanças e construir sua independência financeira.
+          </p>
+        </div>
+        
+        <div class="product-features">
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Diagnóstico Financeiro</h3>
+            <p>Descubra exatamente onde está o problema nas suas finanças e qual o primeiro passo para resolver.</p>
+            <ul class="feature-list">
+              <li>Análise completa da sua situação atual</li>
+              <li>Identificação de vazamentos financeiros</li>
+              <li>Mapeamento de dívidas e gastos</li>
+            </ul>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Planejamento Estratégico</h3>
+            <p>Crie um plano personalizado para quitar suas dívidas e construir sua reserva de emergência.</p>
+            <ul class="feature-list">
+              <li>Estratégias de quitação de dívidas</li>
+              <li>Planejamento de reserva de emergência</li>
+              <li>Definição de metas financeiras</li>
+            </ul>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">🚀</div>
+            <h3>Execução e Resultados</h3>
+            <p>Implemente o método passo a passo e veja suas finanças se transformarem em poucos meses.</p>
+            <ul class="feature-list">
+              <li>Acompanhamento mensal personalizado</li>
+              <li>Ferramentas práticas de controle</li>
+              <li>Suporte da comunidade exclusiva</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+      <div class="container">
+        <div class="benefits-content">
+          <h2>O que você vai <span class="highlight">conquistar</span> com o Método Me Poupe!</h2>
+          <p>
+            Muito mais do que organizar as finanças. Você vai transformar sua relação com o dinheiro para sempre.
+          </p>
+        </div>
+        
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <div class="benefit-icon">💰</div>
+            <h3>Liberdade Financeira</h3>
+            <p>Pare de se preocupar com dinheiro e tenha tranquilidade para viver seus sonhos.</p>
+          </div>
+          
+          <div class="benefit-item">
+            <div class="benefit-icon">🎯</div>
+            <h3>Metas Claras</h3>
+            <p>Saiba exatamente quanto precisa economizar e em quanto tempo vai atingir seus objetivos.</p>
+          </div>
+          
+          <div class="benefit-item benefit-highlight">
+            <div class="benefit-icon">🚀</div>
+            <h3>Crescimento Acelerado</h3>
+            <p>Multiplique seu dinheiro com estratégias de investimento seguras e rentáveis.</p>
+          </div>
+          
+          <div class="benefit-item">
+            <div class="benefit-icon">🛡️</div>
+            <h3>Proteção Total</h3>
+            <p>Tenha uma reserva de emergência robusta para enfrentar qualquer imprevisto.</p>
+          </div>
+          
+          <div class="benefit-item">
+            <div class="benefit-icon">📈</div>
+            <h3>Renda Extra</h3>
+            <p>Descubra como criar fontes de renda passiva e aumentar seus ganhos mensais.</p>
+          </div>
+          
+          <div class="benefit-item">
+            <div class="benefit-icon">🏆</div>
+            <h3>Sucesso Garantido</h3>
+            <p>Método testado e aprovado por milhares de pessoas que já transformaram suas vidas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Objections Section -->
+    <section id="objections" class="objections">
+      <div class="container">
+        <div class="objections-content">
+          <h2>Sei que você está <span class="highlight">pensando</span>...</h2>
+          <p>
+            Vou responder as principais dúvidas que passam pela sua cabeça neste momento:
+          </p>
+        </div>
+        
+        <div class="objections-grid">
+          <div class="objection-item">
+            <div class="objection-question">
+              <div class="objection-icon">Q</div>
+              <div class="objection-text">"Não tenho tempo para estudar finanças"</div>
+            </div>
+            <div class="objection-answer">
+              O método foi criado justamente para quem tem pouco tempo! São apenas 15 minutos por dia, e você pode estudar no seu ritmo, quando e onde quiser.
+            </div>
+          </div>
+          
+          <div class="objection-item">
+            <div class="objection-question">
+              <div class="objection-icon">Q</div>
+              <div class="objection-text">"Não tenho dinheiro para investir"</div>
+            </div>
+            <div class="objection-answer">
+              Você não precisa ter dinheiro para começar! O primeiro passo é organizar o que você já tem. Muitas alunas descobriram dinheiro "perdido" só organizando as finanças.
+            </div>
+          </div>
+          
+          <div class="objection-item">
+            <div class="objection-question">
+              <div class="objection-icon">Q</div>
+              <div class="objection-text">"Sou péssima com números"</div>
+            </div>
+            <div class="objection-answer">
+              Não é sobre ser boa com números! É sobre ter um sistema simples que funciona. Milhares de mulheres que se achavam "péssimas com dinheiro" já transformaram suas vidas.
+            </div>
+          </div>
+          
+          <div class="objection-item">
+            <div class="objection-question">
+              <div class="objection-icon">Q</div>
+              <div class="objection-text">"Já tentei antes e não deu certo"</div>
+            </div>
+            <div class="objection-answer">
+              Porque você não tinha um método comprovado! Este não é mais um curso genérico. É um sistema testado por mais de 100.000 pessoas com resultados reais.
+            </div>
+          </div>
+          
+          <div class="objection-item">
+            <div class="objection-question">
+              <div class="objection-icon">Q</div>
+              <div class="objection-text">"Não entendo de tecnologia"</div>
+            </div>
+            <div class="objection-answer">
+              Tudo foi pensado para ser super simples! Se você consegue usar WhatsApp, consegue usar nossa plataforma. E temos suporte para te ajudar sempre que precisar.
+            </div>
+          </div>
+          
+          <div class="objection-item">
+            <div class="objection-question">
+              <div class="objection-icon">Q</div>
+              <div class="objection-text">"Meu marido não vai apoiar"</div>
+            </div>
+            <div class="objection-answer">
+              Quando ele ver os resultados, vai te apoiar! Muitas alunas relatam que o relacionamento melhorou depois que organizaram as finanças da família.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section id="social-proof" class="social-proof">
+      <div class="container">
+        <div class="social-proof-content">
+          <h2>Mais de <span class="highlight">100.000 mulheres</span> já transformaram suas vidas</h2>
+          <p>
+            Veja alguns dos resultados incríveis que nossas alunas conquistaram:
+          </p>
+        </div>
+        
+        <div class="social-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-target="100000">0</span>
+            <div class="stat-label">Alunas Transformadas</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="2500000">0</span>
+            <div class="stat-label">Economizados em Dívidas</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="98">0</span>
+            <div class="stat-label">Taxa de Satisfação</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="30">0</span>
+            <div class="stat-label">Tempo Médio de Resultados</div>
+          </div>
+        </div>
+        
+        <div class="testimonials-grid">
+          <div class="testimonial-item">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                "Em 3 meses consegui quitar R$ 15.000 em dívidas e ainda criar minha reserva de emergência. O método da Nath mudou minha vida!"
+              </div>
+              <div class="testimonial-rating">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+              </div>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">MS</div>
+              <div class="testimonial-info">
+                <h4>Maria Silva</h4>
+                <p>Professora, São Paulo</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="testimonial-item">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                "Nunca pensei que conseguiria investir. Hoje tenho uma carteira diversificada e renda passiva de R$ 800/mês!"
+              </div>
+              <div class="testimonial-rating">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+              </div>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AC</div>
+              <div class="testimonial-info">
+                <h4>Ana Costa</h4>
+                <p>Enfermeira, Rio de Janeiro</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="testimonial-item">
+            <div class="testimonial-content">
+              <div class="testimonial-text">
+                "O método é muito prático e fácil de seguir. Em 6 meses saí do vermelho e já estou planejando minha casa própria!"
+              </div>
+              <div class="testimonial-rating">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+              </div>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">CS</div>
+              <div class="testimonial-info">
+                <h4>Carla Santos</h4>
+                <p>Vendedora, Belo Horizonte</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="offer" class="offer-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    🎁 Oferta Especial
+                </div>
+                <h2 class="section-title">
+                    Tudo que você precisa para <span class="text-coral">transformar sua vida financeira</span>
+                </h2>
+                <p class="section-subtitle">
+                    Não é só um curso. É um sistema completo de transformação financeira:
+                </p>
+            </div>
+
+            <div class="offer-content">
+                <div class="offer-main">
+                    <div class="offer-modules">
+                        <h3 class="offer-modules-title">O que você vai receber:</h3>
+                        <div class="offer-module">
+                            <div class="offer-module-icon">📊</div>
+                            <div class="offer-module-content">
+                                <h4>Módulo 1: Diagnóstico Financeiro</h4>
+                                <p>Descubra exatamente onde está o problema</p>
+                            </div>
+                        </div>
+                        <div class="offer-module">
+                            <div class="offer-module-icon">📋</div>
+                            <div class="offer-module-content">
+                                <h4>Módulo 2: Plano de Ação</h4>
+                                <p>Roteiro personalizado para sua situação</p>
+                            </div>
+                        </div>
+                        <div class="offer-module">
+                            <div class="offer-module-icon">💰</div>
+                            <div class="offer-module-content">
+                                <h4>Módulo 3: Quitação de Dívidas</h4>
+                                <p>Estratégias para sair do vermelho rapidamente</p>
+                            </div>
+                        </div>
+                        <div class="offer-module">
+                            <div class="offer-module-icon">🏦</div>
+                            <div class="offer-module-content">
+                                <h4>Módulo 4: Reserva de Emergência</h4>
+                                <p>Como criar sua proteção financeira</p>
+                            </div>
+                        </div>
+                        <div class="offer-module">
+                            <div class="offer-module-icon">📈</div>
+                            <div class="offer-module-content">
+                                <h4>Módulo 5: Primeiros Investimentos</h4>
+                                <p>Faça seu dinheiro trabalhar para você</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="offer-bonuses">
+                        <h3 class="offer-bonuses-title">Bônus Exclusivos (Valor: R$ 2.497):</h3>
+                        <div class="offer-bonus">
+                            <div class="offer-bonus-icon">📱</div>
+                            <div class="offer-bonus-content">
+                                <h4>App de Controle Financeiro</h4>
+                                <p>Planilhas automatizadas para organizar suas finanças</p>
+                                <span class="offer-bonus-value">Valor: R$ 497</span>
+                            </div>
+                        </div>
+                        <div class="offer-bonus">
+                            <div class="offer-bonus-icon">👥</div>
+                            <div class="offer-bonus-content">
+                                <h4>Grupo VIP no Telegram</h4>
+                                <p>Suporte direto comigo e networking com outros alunos</p>
+                                <span class="offer-bonus-value">Valor: R$ 997</span>
+                            </div>
+                        </div>
+                        <div class="offer-bonus">
+                            <div class="offer-bonus-icon">🎯</div>
+                            <div class="offer-bonus-content">
+                                <h4>Mentoria em Grupo (3 meses)</h4>
+                                <p>Sessões ao vivo para tirar dúvidas e acelerar resultados</p>
+                                <span class="offer-bonus-value">Valor: R$ 1.997</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="offer-pricing">
+                    <div class="offer-price-card">
+                        <div class="offer-price-header">
+                            <div class="offer-price-badge">🔥 Oferta Limitada</div>
+                            <h3>Método Me Poupe! Completo</h3>
+                        </div>
+                        
+                        <div class="offer-price-comparison">
+                            <div class="offer-price-old">
+                                <span class="offer-price-label">Valor normal:</span>
+                                <span class="offer-price-amount">R$ 2.997</span>
+                            </div>
+                            <div class="offer-price-current">
+                                <span class="offer-price-label">Hoje por apenas:</span>
+                                <span class="offer-price-amount">R$ 497</span>
+                                <span class="offer-price-installments">ou 12x de R$ 49,70</span>
+                            </div>
+                        </div>
+
+                        <div class="offer-urgency">
+                            <div class="offer-timer">
+                                <div class="timer-label">Oferta expira em:</div>
+                                <div class="timer-display">
+                                    <div class="timer-unit">
+                                        <span class="timer-number" id="hours">23</span>
+                                        <span class="timer-text">horas</span>
+                                    </div>
+                                    <div class="timer-unit">
+                                        <span class="timer-number" id="minutes">59</span>
+                                        <span class="timer-text">min</span>
+                                    </div>
+                                    <div class="timer-unit">
+                                        <span class="timer-number" id="seconds">59</span>
+                                        <span class="timer-text">seg</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="offer-scarcity">
+                                <div class="scarcity-text">⚠️ Restam apenas <span id="spots-left">47</span> vagas</div>
+                                <div class="scarcity-bar">
+                                    <div class="scarcity-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn-offer" onclick="openLeadModal()">
+                            QUERO TRANSFORMAR MINHA VIDA AGORA!
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+
+                        <div class="offer-guarantees">
+                            <div class="offer-guarantee">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Garantia de 30 dias</span>
+                            </div>
+                            <div class="offer-guarantee">
+                                <i class="fas fa-lock"></i>
+                                <span>Pagamento 100% seguro</span>
+                            </div>
+                            <div class="offer-guarantee">
+                                <i class="fas fa-medal"></i>
+                                <span>Suporte especializado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section id="guarantee" class="guarantee-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    🛡️ Sua Proteção Total
+                </div>
+                <h2 class="section-title">
+                    <span class="text-coral">Garantia Tripla</span> de 30 dias
+                </h2>
+                <p class="section-subtitle">
+                    Seu investimento está 100% protegido. Se não ficar satisfeita, devolvemos todo seu dinheiro.
+                </p>
+            </div>
+
+            <div class="guarantee-cards">
+                <div class="guarantee-card">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h3 class="guarantee-title">Garantia Incondicional</h3>
+                    <p class="guarantee-text">
+                        Se por qualquer motivo você não ficar satisfeita, devolvemos 100% do seu dinheiro em até 30 dias.
+                    </p>
+                </div>
+                <div class="guarantee-card">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-target"></i>
+                    </div>
+                    <h3 class="guarantee-title">Garantia de Resultados</h3>
+                    <p class="guarantee-text">
+                        Se você aplicar o método e não ver resultados em 30 dias, devolvemos seu dinheiro + R$ 200 pelo seu tempo.
+                    </p>
+                </div>
+                <div class="guarantee-card">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="guarantee-title">Garantia de Suporte</h3>
+                    <p class="guarantee-text">
+                        Suporte especializado por 90 dias. Você nunca ficará sozinha nessa jornada de transformação.
+                    </p>
+                </div>
+            </div>
+
+            <div class="guarantee-promise">
+                <div class="guarantee-promise-content">
+                    <h3>Minha Promessa Pessoal</h3>
+                    <p>
+                        "Eu acredito tanto no poder transformador deste método que assumo todo o risco para você. 
+                        Se não funcionar, você não paga nada. Simples assim."
+                    </p>
+                    <div class="guarantee-signature">
+                        <strong>Nath Arcuri</strong><br>
+                        <span>Criadora do Método Me Poupe!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="final-cta" class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-content">
+                <div class="final-cta-urgency">
+                    <div class="final-timer">
+                        <div class="final-timer-label">⏰ Última chance! Oferta expira em:</div>
+                        <div class="final-timer-display">
+                            <div class="final-timer-unit">
+                                <span class="final-timer-number" id="final-hours">23</span>
+                                <span class="final-timer-text">h</span>
+                            </div>
+                            <div class="final-timer-unit">
+                                <span class="final-timer-number" id="final-minutes">59</span>
+                                <span class="final-timer-text">m</span>
+                            </div>
+                            <div class="final-timer-unit">
+                                <span class="final-timer-number" id="final-seconds">59</span>
+                                <span class="final-timer-text">s</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="final-cta-title">
+                    Não deixe sua <span class="text-coral">liberdade financeira</span> para depois
+                </h2>
+
+                <div class="final-cta-benefits">
+                    <div class="final-benefit">✅ Saia do vermelho em 30 dias</div>
+                    <div class="final-benefit">✅ Crie sua reserva de emergência</div>
+                    <div class="final-benefit">✅ Aprenda a investir do zero</div>
+                    <div class="final-benefit">✅ Tenha tranquilidade financeira</div>
+                </div>
+
+                <div class="final-cta-price">
+                    <div class="final-price-old">De R$ 2.997</div>
+                    <div class="final-price-current">Por apenas R$ 497</div>
+                    <div class="final-price-economy">Você economiza R$ 2.500!</div>
+                </div>
+
+                <button class="btn-final-cta" onclick="openLeadModal()">
+                    SIM! QUERO TRANSFORMAR MINHA VIDA AGORA!
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+
+                <div class="final-cta-testimonial">
+                    <div class="final-testimonial-rating">★★★★★</div>
+                    <p class="final-testimonial-text">
+                        "Melhor investimento que já fiz na vida. Em 60 dias saí de R$ 8 mil em dívidas para ter R$ 3 mil na poupança!"
+                    </p>
+                    <div class="final-testimonial-author">- Marina Costa, 29 anos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    ❓ Dúvidas Frequentes
+                </div>
+                <h2 class="section-title">
+                    Ainda tem <span class="text-coral">dúvidas?</span>
+                </h2>
+                <p class="section-subtitle">
+                    Aqui estão as respostas para as perguntas mais comuns:
+                </p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Como funciona o método exatamente?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O método é dividido em 5 módulos práticos que você pode fazer no seu próprio ritmo. Cada módulo tem vídeo-aulas, exercícios práticos e planilhas para aplicar imediatamente na sua vida financeira.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Quanto tempo preciso dedicar por dia?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Apenas 15-20 minutos por dia são suficientes. O método foi criado para pessoas ocupadas que querem resultados práticos sem perder tempo com teoria desnecessária.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Funciona mesmo para quem está muito endividado?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Já ajudei pessoas com mais de R$ 100 mil em dívidas. O método inclui estratégias específicas para negociação de dívidas e reorganização financeira, independente do valor.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>E se eu não entender nada de investimentos?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Perfeito! O método é feito para iniciantes completos. Explico tudo de forma simples, sem jargões complicados, começando do absoluto zero até você se tornar uma investidora confiante.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Como funciona a garantia?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Você tem 30 dias para testar o método. Se não ficar satisfeita por qualquer motivo, devolvemos 100% do seu dinheiro, sem perguntas, sem burocracia.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Posso parcelar o pagamento?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Você pode parcelar em até 12x no cartão de crédito. São apenas R$ 49,70 por mês - menos do que você gasta em delivery!</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Por quanto tempo tenho acesso ao conteúdo?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O acesso é vitalício! Você pode assistir as aulas quantas vezes quiser, no seu ritmo, e sempre terá acesso às atualizações do método.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Vou ter suporte se tiver dúvidas?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Claro! Você terá acesso ao grupo VIP no Telegram onde eu e minha equipe respondemos dúvidas diariamente. Além disso, há mentorias em grupo mensais ao vivo.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-contact">
+                <h3>Ainda tem dúvidas?</h3>
+                <p>Entre em contato conosco pelo WhatsApp: <strong>(11) 99999-9999</strong></p>
+                <div class="faq-reminder">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Lembre-se: você tem 30 dias de garantia total!</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section class="offer">
+      <div class="container">
+        <div class="offer-content">
+          <h2>Oferta <span class="highlight">Especial</span></h2>
+          <p>Transforme sua vida profissional com nossa metodologia comprovada. Acesso completo por um preço especial.</p>
+        </div>
+        
+        <div class="offer-container">
+          <div class="offer-card">
+            <div class="offer-badge">Oferta Limitada</div>
+            
+            <h3 class="offer-title">Acesso Completo ao Método</h3>
+            <p class="offer-subtitle">Tudo que você precisa para dominar as técnicas e alcançar resultados extraordinários</p>
+            
+            <div class="offer-pricing">
+              <div class="offer-price-old">De R$ 997</div>
+              <div class="offer-price-new">R$ 497</div>
+              <div class="offer-price-installments">ou 12x de R$ 49,90</div>
+              <div class="offer-savings">Economia de R$ 500</div>
+            </div>
+            
+            <div class="offer-bonuses">
+              <h3>Bônus Exclusivos Inclusos:</h3>
+              <ul class="bonus-list">
+                <li class="bonus-item">
+                  <div class="bonus-icon">1</div>
+                  <div class="bonus-content">
+                    <h4>E-book Estratégias Avançadas</h4>
+                    <p>Guia completo com técnicas exclusivas</p>
+                  </div>
+                  <div class="bonus-value">R$ 197</div>
+                </li>
+                <li class="bonus-item">
+                  <div class="bonus-icon">2</div>
+                  <div class="bonus-content">
+                    <h4>Planilhas de Controle</h4>
+                    <p>Templates prontos para organização</p>
+                  </div>
+                  <div class="bonus-value">R$ 97</div>
+                </li>
+                <li class="bonus-item">
+                  <div class="bonus-icon">3</div>
+                  <div class="bonus-content">
+                    <h4>Acesso ao Grupo VIP</h4>
+                    <p>Comunidade exclusiva de membros</p>
+                  </div>
+                  <div class="bonus-value">R$ 297</div>
+                </li>
+                <li class="bonus-item">
+                  <div class="bonus-icon">4</div>
+                  <div class="bonus-content">
+                    <h4>Suporte Prioritário</h4>
+                    <p>Atendimento direto por 90 dias</p>
+                  </div>
+                  <div class="bonus-value">R$ 197</div>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="offer-cta">
+              <a href="#" class="offer-button">Quero Garantir Minha Vaga</a>
+              <div class="offer-guarantee">
+                <span class="offer-guarantee-icon">🛡️</span>
+                Garantia de 30 dias ou seu dinheiro de volta
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="guarantee">
+      <div class="container">
+        <div class="guarantee-content">
+          <div class="guarantee-text">
+            <h2>Garantia <span class="highlight">Total</span></h2>
+            <p>Estamos tão confiantes na qualidade do nosso método que oferecemos uma garantia incondicional. Se você não ficar satisfeito, devolvemos 100% do seu investimento.</p>
+            
+            <ul class="guarantee-features">
+              <li class="guarantee-feature">30 dias de garantia total</li>
+              <li class="guarantee-feature">Sem perguntas ou burocracias</li>
+              <li class="guarantee-feature">Reembolso em até 7 dias úteis</li>
+              <li class="guarantee-feature">Suporte dedicado durante todo período</li>
+            </ul>
+          </div>
+          
+          <div class="guarantee-visual">
+            <div class="guarantee-badge">
+              <div class="guarantee-badge-text">
+                <div class="guarantee-badge-days">30</div>
+                <div class="guarantee-badge-label">Dias</div>
+              </div>
+            </div>
+            <p class="guarantee-description">
+              Experimente sem riscos. Se não transformar seus resultados em 30 dias, devolvemos todo seu investimento.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta-content">
+          <h2>Não Perca Esta <span class="highlight">Oportunidade</span></h2>
+          <p>Milhares de pessoas já transformaram suas vidas com nosso método. Agora é a sua vez de alcançar o sucesso que sempre sonhou.</p>
+          
+          <div class="final-cta-urgency">
+            <h3>⏰ Oferta por Tempo Limitado</h3>
+            <p>Esta condição especial expira em breve. Garante sua vaga agora e comece sua transformação hoje mesmo.</p>
+          </div>
+          
+          <a href="#" class="final-cta-button">Quero Transformar Minha Vida Agora</a>
+          
+          <div class="final-cta-security">
+            <div class="security-item">
+              <span class="security-icon">🔒</span>
+              <span>Pagamento 100% Seguro</span>
+            </div>
+            <div class="security-item">
+              <span class="security-icon">🛡️</span>
+              <span>Garantia de 30 Dias</span>
+            </div>
+            <div class="security-item">
+              <span class="security-icon">⚡</span>
+              <span>Acesso Imediato</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+      <div class="container">
+        <div class="faq-content">
+          <h2>Perguntas <span class="highlight">Frequentes</span></h2>
+          <p>Tire suas dúvidas sobre nosso método e descubra como ele pode transformar sua vida profissional.</p>
+        </div>
+        
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">
+              <h3>Como funciona o método exatamente?</h3>
+              <div class="faq-icon">+</div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-content">
+                <p>Nosso método é baseado em técnicas comprovadas que combinam estratégias práticas com desenvolvimento pessoal.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">
+              <h3>Quanto tempo leva para ver resultados?</h3>
+              <div class="faq-icon">+</div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-content">
+                <p>A maioria dos nossos alunos começa a ver os primeiros resultados já nas primeiras semanas.</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)">
+              <h3>Preciso de conhecimento prévio?</h3>
+              <div class="faq-icon">+</div>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-content">
+                <p>Não! Nosso método foi desenvolvido para pessoas de todos os níveis.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+      <div class="container">
+        <div class="faq-content">
+          <h2>Perguntas <span class="highlight">Frequentes</span></h2>
+          <p>Tire suas dúvidas sobre o método e comece sua transformação financeira hoje mesmo.</p>
+          
+          <div class="faq-container">
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <h3>Como funciona o método Me Poupe?</h3>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>Nosso método é baseado em estratégias comprovadas de educação financeira, organizadas em um sistema passo a passo que qualquer pessoa pode seguir. Você terá acesso a vídeo-aulas, planilhas, e-books e suporte direto para implementar as técnicas em sua vida financeira.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <h3>Quanto tempo leva para ver resultados?</h3>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>A maioria dos nossos alunos começa a ver os primeiros resultados já nas primeiras semanas. Em 30 dias, seguindo o método corretamente, você já terá uma nova perspectiva sobre suas finanças e estará no caminho certo para a independência financeira.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <h3>Preciso ter conhecimento prévio em finanças?</h3>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>Não! Nosso método foi desenvolvido especialmente para iniciantes. Começamos do básico e evoluímos gradualmente. Mesmo se você nunca teve controle financeiro antes, conseguirá acompanhar e aplicar todas as estratégias.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <h3>O que está incluído no curso?</h3>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>Você terá acesso a mais de 50 vídeo-aulas, planilhas de controle financeiro, e-books exclusivos, templates prontos, acesso ao grupo VIP no Telegram e suporte direto comigo por 90 dias. Tudo que você precisa para transformar sua vida financeira.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <h3>Como funciona a garantia?</h3>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>Oferecemos 30 dias de garantia incondicional. Se por qualquer motivo você não ficar satisfeito com o conteúdo, basta solicitar o reembolso e devolvemos 100% do seu investimento, sem perguntas ou burocracias.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <h3>Por quanto tempo terei acesso ao conteúdo?</h3>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-content">
+                  <p>O acesso ao conteúdo é vitalício! Uma vez que você adquire o curso, pode acessar todo o material quantas vezes quiser, para sempre. Além disso, você receberá todas as atualizações futuras sem custo adicional.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Me Poupe!</h3>
+                    <p>Transformando vidas através da educação financeira</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Links Úteis</h4>
+                        <a href="#">Política de Privacidade</a>
+                        <a href="#">Termos de Uso</a>
+                        <a href="#">Contato</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Suporte</h4>
+                        <a href="#">Central de Ajuda</a>
+                        <a href="#">WhatsApp: (11) 99999-9999</a>
+                        <a href="#">Email: contato@mepoupe.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Me Poupe! Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeVideoModal()">&times;</span>
+            <div class="modal-video">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lead Capture Modal -->
+    <div id="leadModal" class="modal">
+        <div class="modal-content modal-lead">
+            <span class="modal-close" onclick="closeLeadModal()">&times;</span>
+            <div class="modal-lead-content">
+                <h3>🎉 Parabéns! Você está a um passo da sua transformação financeira!</h3>
+                <p>Preencha os dados abaixo para garantir sua vaga com desconto especial:</p>
+                
+                <form id="leadForm" class="lead-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu melhor e-mail" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Seu WhatsApp (com DDD)" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-lead-submit">
+                        GARANTIR MINHA VAGA COM DESCONTO!
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+                
+                <div class="lead-guarantees">
+                    <div class="lead-guarantee">
+                        <i class="fas fa-lock"></i>
+                        <span>Seus dados estão seguros</span>
+                    </div>
+                    <div class="lead-guarantee">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Garantia de 30 dias</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
