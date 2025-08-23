@@ -123,7 +123,7 @@ export default function GuaranteeSection() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-coral text-white px-12 py-6 rounded-full font-bold text-2xl shadow-lg hover:shadow-xl transition-all duration-300 mb-6"
+            className="bg-coral text-white px-12 py-6 rounded-full font-bold md:text-2xl text-[14px] shadow-lg hover:shadow-xl transition-all duration-300 mb-6"
           >
             SIM, QUERO GARANTIR MINHA VAGA!
           </motion.button>

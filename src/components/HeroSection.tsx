@@ -66,7 +66,7 @@ export default function HeroSection() {
               className="group bg-coral hover:bg-coral-600 text-white font-bold py-6 px-12 rounded-full text-[14px] md:text-2xl transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-3xl flex items-center gap-4 max-w-2xl"
             >
               QUERO TRANSFORMAR MINHA VIDA AGORA!
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-2 transition-transform" />
+              <ArrowRight className="w-4 h-4 md:w-8 md:h-8 group-hover:translate-x-2 transition-transform" />
             </button>
           </motion.div>
 

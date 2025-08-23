@@ -230,7 +230,7 @@ export default function ObjectionsSection() {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="bg-white text-coral px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-xl transition-all duration-300 flex items-center gap-2"
+              className="bg-white text-coral px-8 py-4 rounded-full font-bold md:text-lg text-[13px] shadow-lg hover:shadow-xl transition-all duration-300 flex items-center gap-2"
             >
               <Zap className="w-5 h-5" />
               SIM, EU QUERO MUDAR MINHA VIDA!

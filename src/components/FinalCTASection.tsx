@@ -163,10 +163,10 @@ export default function FinalCTASection() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-yellow-300 text-coral px-16 py-8 rounded-full font-bold text-3xl shadow-2xl hover:shadow-3xl transition-all duration-300 mb-8 flex items-center gap-4 mx-auto"
+            className="bg-yellow-300 text-coral px-16 py-8 rounded-full font-bold md:text-3xl text-[12px] shadow-2xl hover:shadow-3xl transition-all duration-300 mb-8 flex items-center gap-4 mx-auto"
           >
             SIM! QUERO MUDAR MINHA VIDA AGORA!
-            <ArrowRight className="w-8 h-8" />
+            <ArrowRight className="w-4 h-4 md:w-8 md:h-8" />
           </motion.button>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto text-sm">
