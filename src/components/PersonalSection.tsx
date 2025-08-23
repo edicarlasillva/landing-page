@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { Award } from "lucide-react";
 
+import avatar from "../assets/avatar.png";
+
 export default function PersonalSection() {
   return (
     <section className="py-20 bg-mint-50 relative overflow-hidden">
@@ -21,7 +23,7 @@ export default function PersonalSection() {
             className="relative w-full h-full flex justify-center"
           >
             <img
-              src="/src/assets/avatar.png"
+              src={avatar}
               alt="Instrutora do curso"
               className="w-full h-full max-w-lg max-h-lg object-cover rounded-2xl shadow-lg"
             />
