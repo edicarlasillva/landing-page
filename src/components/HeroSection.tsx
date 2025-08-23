@@ -33,7 +33,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="text-5xl md:text-5xl lg:text-5xl xl:text-7xl font-bold xl:max-w-6xl mx-auto text-petrol leading-tight mb-8"
+            className="text-4xl md:text-5xl lg:text-5xl xl:text-7xl font-bold xl:max-w-6xl mx-auto text-petrol leading-tight mb-8"
           >
             Saia do <span className="text-coral relative">vermelho</span> e
             construa sua{" "}
@@ -45,7 +45,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
-            className="text-2xl md:text-3xl lg:text-3xl text-gray-dark mb-12 leading-relaxed max-w-4xl mx-auto"
+            className="text-1xl md:text-3xl lg:text-3xl text-gray-dark mb-12 leading-relaxed max-w-4xl mx-auto"
           >
             O método <strong>passo a passo</strong> que já transformou a vida
             financeira de milhares de pessoas.{" "}
@@ -63,10 +63,10 @@ export default function HeroSection() {
           >
             <button
               onClick={handleCtaClick}
-              className="group bg-coral hover:bg-coral-600 text-white font-bold py-6 px-12 rounded-full text-1xl md:text-2xl transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-3xl flex items-center gap-4 max-w-2xl"
+              className="group bg-coral hover:bg-coral-600 text-white font-bold py-6 px-12 rounded-full text-[14px] md:text-2xl transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-3xl flex items-center gap-4 max-w-2xl"
             >
               QUERO TRANSFORMAR MINHA VIDA AGORA!
-              <ArrowRight className="w-8 h-8 group-hover:translate-x-2 transition-transform" />
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-2 transition-transform" />
             </button>
           </motion.div>
 
