@@ -25,7 +25,7 @@ export default function HeroSection() {
             transition={{ delay: 0.2 }}
             className="inline-flex items-center bg-mint-300 text-petrol px-6 py-3 rounded-full text-base font-medium mb-8"
           >
-            ✨ +10.000 pessoas já transformaram suas vidas
+            ✨ +10k pessoas já transformaram suas vidas
           </motion.div>
 
           {/* Main Headline */}
@@ -65,7 +65,7 @@ export default function HeroSection() {
               onClick={handleCtaClick}
               className="group bg-coral hover:bg-coral-600 text-white font-bold py-6 px-12 rounded-full text-[14px] md:text-2xl transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-3xl flex items-center gap-4 max-w-2xl"
             >
-              QUERO TRANSFORMAR MINHA VIDA AGORA!
+              QUERO TRANSFORMAR MINHA VIDA!
               <ArrowRight className="w-4 h-4 md:w-8 md:h-8 group-hover:translate-x-2 transition-transform" />
             </button>
           </motion.div>
